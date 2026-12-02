@@ -116,6 +116,17 @@ flowchart TD
     J --> K([結束])
 ```
 
+## 判定規則
+
+| 規則 | 內容 | 對應的製程變化 |
+|---|---|---|
+| R1 | 單點超出 ±3σ | 突發異常 |
+| R2 | 連續 9 點落在中心線同一側 | 製程中心偏移 |
+| R3 | 連續 6 點持續上升或下降 | 漂移（零件劣化、耗材消耗等） |
+| R4 | 連續 3 點中有 2 點超出同側 2σ | 偏移或變異擴大的前兆 |
+
+管制圖使用 I-MR 管制圖（個別值－移動全距），σ 以移動全距的平均估算。
+
 ## 使用方式
 
 執行需求：Python 3.8 以上。
@@ -171,12 +182,8 @@ python -m pytest
 - 程式碼由 AI 協助產生，經執行並確認輸出結果後納入，並以 pytest 驗證結果
 - 異常判斷全部由程式規則執行，確保結果一致、可追溯
 
-## English Summary
-
-An SPC (Statistical Process Control) monitoring tool for equipment sensor data. It checks data quality, builds I-MR control limits, applies four Western Electric/Nelson-style rules, maps each violation to an OCAP (Out of Control Action Plan), and generates a report, control charts, and a Power BI-ready CSV. Correctness is verified at four levels, including a 300,000-point test confirming false-alarm rates match statistical theory. All data is synthetic.
-
-## Author
+## 作者
 
 **Arista Wu**（[@codingarista](https://github.com/codingarista)）
 
-B.S. in Computer Science｜Interests: Japanese, AI
+資訊工程學系畢業｜興趣：日文、AI
