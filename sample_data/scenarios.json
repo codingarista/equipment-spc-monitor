@@ -1,0 +1,30 @@
+{
+  "dirty_rows": {
+    "missing": 1,
+    "non_numeric": 1,
+    "duplicate": 1
+  },
+  "scenarios": [
+    {
+      "tool": "EQP-B",
+      "parameter": "chamber_temp",
+      "type": "drift",
+      "start": 141,
+      "note": "溫度從第 141 片起逐漸上升（漂移）"
+    },
+    {
+      "tool": "EQP-C",
+      "parameter": "chamber_pressure",
+      "type": "shift",
+      "start": 151,
+      "note": "壓力從第 151 片起整體上移 1.5σ（中心偏移）"
+    },
+    {
+      "tool": "EQP-C",
+      "parameter": "chamber_temp",
+      "type": "spike",
+      "start": 121,
+      "note": "溫度在第 121 片突然偏高 5σ（突發異常）"
+    }
+  ]
+}

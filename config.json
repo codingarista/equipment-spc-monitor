@@ -1,0 +1,18 @@
+{
+  "columns": {
+    "timestamp": "timestamp",
+    "tool": "tool_id",
+    "lot": "lot_id",
+    "wafer": "wafer_id",
+    "parameter": "parameter",
+    "value": "value"
+  },
+  "baseline_count": 100,
+  "rules": {
+    "R1": {"enabled": true, "sigma": 3},
+    "R2": {"enabled": true, "run_length": 9},
+    "R3": {"enabled": true, "trend_length": 6},
+    "R4": {"enabled": true, "window": 3, "count": 2, "sigma": 2}
+  },
+  "fixed_limits": {}
+}
