@@ -93,6 +93,7 @@ def test_false_alarm_rate_matches_theory():
     hits = check_rules(values, 0, 1, RULES)
     for rule, p in THEORY.items():
         rate = len(hits[rule]) / len(values)
+        print(f"{rule}: 實際 {rate:.5f} / 理論 {p:.5f}")
         assert rate == pytest.approx(p, rel=0.1), f"{rule}: {rate:.5f} vs {p:.5f}"
 
 
