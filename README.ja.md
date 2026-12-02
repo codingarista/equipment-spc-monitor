@@ -154,4 +154,5 @@ python -m pytest
 **Arista Wu**（[@codingarista](https://github.com/codingarista)）
 
 理学部情報科学科卒業。
+
 興味のある分野：日本語学習、AI
